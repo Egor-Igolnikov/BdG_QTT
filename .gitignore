@@ -1,0 +1,15 @@
+# Julia
+Manifest.toml
+*.ji
+
+# Generated results
+results/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
